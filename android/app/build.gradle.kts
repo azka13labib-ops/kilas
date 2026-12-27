@@ -57,8 +57,8 @@ tasks.configureEach {
                 .get()
                 .asFile
             val src = when {
-                flutterApk.exists() -> flutterApk
                 gradleApk.exists() -> gradleApk
+                flutterApk.exists() -> flutterApk
                 else -> null
             }
             val ver = android.defaultConfig.versionName ?: "1.0.0"
